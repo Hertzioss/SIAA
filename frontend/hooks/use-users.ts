@@ -29,10 +29,13 @@ export function useUsers() {
     }, [])
 
     useEffect(() => {
-        fetchUsers()
+        const timer = window.setTimeout(() => {
+            void fetchUsers()
+        }, 0)
+        return () => window.clearTimeout(timer)
     }, [fetchUsers])
 
-    const addUser = async (data: { email: string; fullName: string; role: 'admin' | 'operator' | 'tenant', password?: string, tenantId?: string }) => {
+    const addUser = async (data: { email: string; fullName: string; role: 'admin' | 'operator' | 'tenant' | 'owner', password?: string, tenantId?: string }) => {
         const token = await getAccessToken()
         const res = await createUser(token, data)
         if (res.success) {
@@ -49,7 +52,7 @@ export function useUsers() {
         }
     }
 
-    const updateUserAction = async (userId: string, data: { role: 'admin' | 'operator' | 'tenant', password?: string }) => {
+    const updateUserAction = async (userId: string, data: { role: 'admin' | 'operator' | 'tenant' | 'owner', password?: string }) => {
         const token = await getAccessToken()
         const res = await updateUser(token, userId, data)
         if (res.success) {

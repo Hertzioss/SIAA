@@ -7,31 +7,33 @@
 
 ## 1. Naming e Identidad de Marca
 
-### ¿Por qué cambiar "SIAA" (y desvincularlo de "Escritorio Legal")?
-- **SIAA** suena a siglas gubernamentales o software de escritorio antiguo; no comunica modernidad, facilidad ni valor financiero.
+### ¿Por qué crear una marca SaaS propia (y desvincularla de "Escritorio Legal")?
+- Usar siglas genéricas o internas suena a software de escritorio antiguo y no comunica modernidad, facilidad ni valor financiero.
 - En el código actual ([frontend/app/layout.tsx](frontend/app/layout.tsx), [database_migrations/schema.sql](database_migrations/schema.sql) y [README.md](README.md)), la marca está mezclada con **"Escritorio Legal"**, lo cual limita la percepción comercial si le vendes a inmobiliarias, administradoras o dueños independientes.
 - Un buen nombre SaaS debe ser **corto (2–3 sílabas)**, fácil de pronunciar por teléfono/WhatsApp, escalable de Venezuela a toda Latinoamérica y transmitir **orden, control financiero y profesionalismo**.
 
-### Propuestas de Nombres por Territorio de Marca
+> [!NOTE]
+> **Nombres descartados por ya existir en PropTech:** *Rentaria*, *Rentix*, *Arendia / Arrendia* (`arrendia.lat`), *Predia* (`getpredia.com`), *Domera*, *Rentora*, *Rentiva* y *RentaClara*.
+
+### Propuestas de Nombres por Territorio de Marca (Filtradas sin Competidores Directos)
 
 | Territorio | Opciones | Qué transmite | Ideal si tu enfoque es... |
 | :--- | :--- | :--- | :--- |
-| **PropTech Moderno (Estilo Alegra / Stripe)** | **Rentaria**, **Arendia**, **Rentix**, **Domera** | Tecnología moderna, confianza, escalabilidad regional | Posicionarte como el SaaS líder de alquileres en LatAm |
-| **Resonancia Local / Patrimonial** | **CanonHQ**, **MiCanon**, **Predia**, **Patrimonia** | En Venezuela/LatAm el alquiler se llama *"canon de arrendamiento"* — conexión inmediata | Administradoras formales, escritorios jurídicos y dueños de edificios |
-| **Directo y Claro (Ideal para Ads fríos)** | **InmoFlow**, **RentFlow**, **AlquilaPro**, **CobraRenta** | Se entiende en 1 segundo qué hace el software | Conversión rápida en anuncios de Meta/Google sin explicar la marca |
-| **Cercano y Memorizable** | **Llaveo**, **HabitaPay**, **KasaControl**, **NidoPro** | Accesible, menos frío, amigable para inquilinos y propietarios | Propietarios independientes + pequeñas administradoras |
+| **PropTech Moderno (Escalable a LatAm)** | **Solventio**, **Patrimio**, **Fincario** | Solvencia, orden financiero, solidez patrimonial | Posicionarte como el SaaS líder de alquileres en Venezuela y toda LatAm |
+| **Resonancia Local / Inmobiliaria** | **Canonis**, **MiCanon**, **CanonHQ**, **CobraCanon** | En Venezuela/Colombia el alquiler se llama *"canon de arrendamiento"* — conexión inmediata | Administradoras formales, escritorios jurídicos y dueños de edificios |
+| **Directo y Claro (Ideal para Ads fríos)** | **InmoClaro**, **CasaClaro**, **AlquilaHQ** | Se entiende en 1 segundo qué hace el software | Conversión rápida en anuncios de Meta/Google sin explicar la marca |
 
 ### Top 3 Recomendado
 
-1. **Rentaria** *(Recomendación #1 — Balance perfecto)*: Suena tan sólido y amigable como marcas SaaS latinas exitosas (Alegra, Siigo, Holded). Funciona igual de bien para una inmobiliaria grande en Caracas, Bogotá o Panamá que para un propietario con 10 locales. Tagline sugerido: *"Rentaria — Tus alquileres, cobros y propietarios en orden."*
-2. **Arendia** *(Recomendación #2 — Más corporativo/premium)*: Derivado de *arrendamiento*, elegante, distintivo y con menos saturación de palabras genéricas como "rent" en buscadores y dominios.
-3. **MiCanon / CanonFlow** *(Recomendación #3 — Diferenciación cultural)*: Habla exactamente el idioma legal e inmobiliario de Venezuela y gran parte de Hispanoamérica. Genera curiosidad instantánea en el nicho correcto.
+1. **Canonis** *(Recomendación #1 — Balance elegante y distintivo)*: Corto, memorable, con raíz directa en *canon de arrendamiento* pero con sonoridad moderna de software B2B. Funciona muy bien para administradoras, escritorios jurídicos y propietarios. Tagline sugerido: *"Canonis — Tus alquileres, cobros y propietarios en orden."*
+2. **Solventio** *(Recomendación #2 — Más financiero y regional)*: Evoca *solvencia*, control de morosidad y claridad de flujo de caja. No depende de palabras locales, por lo que escala sin fricción a toda Latinoamérica.
+3. **MiCanon / InmoClaro** *(Recomendación #3 — Máxima claridad inmediata)*: *MiCanon* conecta al instante con el lenguaje del nicho en Venezuela y Colombia; *InmoClaro* comunica transparencia financiera en 1 segundo para campañas de anuncios fríos.
 
 > [!TIP]
 > **Checklist antes de decidir el nombre definitivo (toma 20 minutos):**
-> 1. Disponibilidad de dominio `.com` o `.app` (ej. `rentaria.app` / `getrentaria.com`).
-> 2. Disponibilidad de handle consistente en Instagram, TikTok y LinkedIn (`@rentaria.app` o `@usarentaria`).
-> 3. Búsqueda rápida en Google y registro de marcas (SAPI en Venezuela / TMview) para evitar conflictos con inmobiliarias ya existentes.
+> 1. Disponibilidad de dominio `.com` o `.app` (ej. `canonis.app`, `solventio.app`, `micanon.com`).
+> 2. Disponibilidad de handle consistente en Instagram, Threads y LinkedIn (ej. `@canonis.app` o `@usasolventio`).
+> 3. Búsqueda rápida en Google y registro de marcas (SAPI en Venezuela / TMview) antes de comprar dominio.
 > 4. **Prueba de WhatsApp**: dilo en voz alta en una nota de voz; si la otra persona tiene que preguntar "¿cómo se escribe?", descártalo.
 
 ---

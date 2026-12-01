@@ -55,7 +55,7 @@ export async function getUnlinkedTenants(accessToken: string) {
 
 export async function createUser(
     accessToken: string,
-    data: { email: string; fullName: string; role: 'admin' | 'operator' | 'tenant'; password?: string; tenantId?: string }
+    data: { email: string; fullName: string; role: 'admin' | 'operator' | 'tenant' | 'owner'; password?: string; tenantId?: string }
 ) {
     try {
         const auth = await requireAdminAction(accessToken)
@@ -108,7 +108,7 @@ export async function createUser(
 export async function updateUser(
     accessToken: string,
     userId: string,
-    data: { role: 'admin' | 'operator' | 'tenant'; password?: string }
+    data: { role: 'admin' | 'operator' | 'tenant' | 'owner'; password?: string }
 ) {
     try {
         const auth = await requireAdminAction(accessToken)

@@ -85,7 +85,7 @@ export function SessionTimeoutGuard({
             description: `Tu sesión expiró tras ${timeoutMinutes} minutos sin actividad.`,
             duration: 6000,
         })
-        router.replace('/signin')
+        router.replace('/signin?reason=timeout')
     }, [router, timeoutMinutes])
 
     const handleStayConnected = useCallback(() => {

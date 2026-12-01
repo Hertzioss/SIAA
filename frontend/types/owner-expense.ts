@@ -1,4 +1,4 @@
-export type OwnerExpenseCategory = 'withdrawal' | 'tax' | 'fee' | 'maintenance' | 'other';
+export type OwnerExpenseCategory = 'withdrawal' | 'tax' | 'fee' | 'maintenance' | 'utilities' | 'other' | string;
 export type OwnerExpenseStatus = 'pending' | 'paid' | 'cancelled';
 
 export interface OwnerExpense {

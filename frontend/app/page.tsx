@@ -1,17 +1,32 @@
+import { LoginForm } from "@/components/login-form"
+import { getCompany } from "@/actions/company"
 
-import { LoginForm } from "@/components/login-form";
+export const dynamic = 'force-dynamic'
+
+interface HomeProps {
+    searchParams?: Promise<{ reason?: string }>
+}
 
 /**
- * Página principal (Landing Page).
- * Actualmente renderiza el formulario de inicio de sesión.
+ * Página principal.
+ * Renderiza el acceso al sistema con la identidad configurada de la empresa.
  */
-export default async function Home() {
+export default async function Home({ searchParams }: HomeProps) {
+    const [companyRes, resolvedSearch] = await Promise.all([
+        getCompany().catch(() => ({ success: false, data: null })),
+        searchParams ? searchParams : Promise.resolve({} as { reason?: string }),
+    ])
 
-  return (
-    <div className="bg-muted flex min-h-svh flex-col items-center justify-center p-6 md:p-10">
-      <div className="w-full max-w-sm md:max-w-4xl">
-        <LoginForm />
-      </div>
-    </div>
-  )
+    const company = companyRes.success ? companyRes.data : null
+
+    return (
+        <LoginForm
+            reason={resolvedSearch?.reason}
+            branding={{
+                companyName: company?.name ?? null,
+                logoUrl: company?.logo_url ?? null,
+                supportEmail: company?.email ?? null,
+            }}
+        />
+    )
 }
