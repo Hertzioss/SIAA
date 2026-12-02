@@ -134,3 +134,17 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Project documentation
+Docs/
+
+# Python / Flet mobile app
+__pycache__/
+*.py[cod]
+movil/.venv/
+movil/build/
+movil/.env
+movil/storage/
+
+movil/
+
